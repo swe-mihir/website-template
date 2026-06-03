@@ -1,0 +1,50 @@
+{
+  "businessName": "Sunrise Plumbing",
+  "tagline": "Fast, Reliable Plumbing Services",
+  "primaryColor": "#2563eb",
+  "phone": "555-123-4567",
+  "email": "hello@sunriseplumbing.com",
+  "heroText": "Your Local Plumbing Experts",
+  "heroSubtext": "Available 24/7 for emergencies. Licensed & insured.",
+  "services": [
+    { "title": "Emergency Repairs", "description": "Round-the-clock service for urgent plumbing issues." },
+    { "title": "Pipe Installation", "description": "New pipes installed cleanly and efficiently." },
+    { "title": "Drain Cleaning", "description": "Blocked drains cleared fast with modern equipment." },
+    { "title": "Faucet Replacement", "description": "New faucets installed within minutes." }
+  ],
+  "ctaText": "Get a Free Quote",
+  "theme": {
+    "primaryColor": "#3ec5cf",
+    "primaryColorHover": "#7e22ce",
+    "primaryColorLight": "#faf5ff"
+  },
+
+  "about": {
+    "heading": "About Us",
+    "story": "We've been serving the local community since 2005 with honest, reliable plumbing work.",
+    "values": [
+      { "title": "Honest Pricing", "description": "No hidden fees. Ever." },
+      { "title": "Licensed & Insured", "description": "Fully certified for your peace of mind." },
+      { "title": "24/7 Availability", "description": "We're here when you need us most." }
+    ]
+  },
+  "contact": {
+    "heading": "Get In Touch",
+    "subheading": "We usually respond within the hour.",
+    "address": "123 Main Street, Springfield",
+    "phone": "555-123-4567",
+    "email": "hello@sunriseplumbing.com"
+  },
+
+  "footer": {
+    "tagline": "Quality plumbing you can count on.",
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about" },
+      { "label": "Services", "href": "/services" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "copyrightYear": "2024"
+  }
+
+}
