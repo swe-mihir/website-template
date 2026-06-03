@@ -14,9 +14,9 @@
   ],
   "ctaText": "Get a Free Quote",
   "theme": {
-    "primaryColor": "#3ec5cf",
-    "primaryColorHover": "#7e22ce",
-    "primaryColorLight": "#faf5ff"
+    "primaryColor": "#122dde",
+    "primaryColorHover": "#323a6b",
+    "primaryColorLight": "#323a6b"
   },
 
   "about": {
